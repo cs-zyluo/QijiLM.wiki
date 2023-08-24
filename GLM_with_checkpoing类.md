@@ -1,6 +1,6 @@
 * 可以使用`checkpoint_path`
 
-### `GLM`class
+# `GLM`class
 
 ```python
 from langchain.prompts import PromptTemplate
