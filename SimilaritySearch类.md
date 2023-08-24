@@ -1,7 +1,7 @@
 
 * 注意!!!你使用的路径必须是`./`的相对路径或者是`/home/`的绝对路径,不可以使用`~/`的路径
 
-#### `__init__`构造函数
+# `__init__`构造函数
 ```python
 def __init__(self, embeddings=None):  # 注意:默认的模型的类型是`text2vec-large-chinese`
 ```
@@ -9,7 +9,7 @@ def __init__(self, embeddings=None):  # 注意:默认的模型的类型是`text2
 1. `embeddings`是一个模型,如果你不传入,那么就会使用默认的模型(一般不需要传入)
 
 
-#### `load_text`加载文本内容
+# `load_text`加载文本内容
 
 * 相似度匹配
 
@@ -21,7 +21,7 @@ file_path = "./xuhe/data/car_names.txt"  # 注意!!!你使用的路径必须是`
 ss.load_text(file_path=file_path, chunk_size=100, chunk_overlap=50)  # 加载文本
 ```
 
-#### `load_dir`加载一个文件夹下面的全部内容
+# `load_dir`加载一个文件夹下面的全部内容
 
 * 参数介绍
 * `def load_dir(self, dir_path: str, loader_cls: FILE_LOADER_TYPE, chunk_size: int = 300, chunk_overlap: int = 100,
@@ -45,7 +45,7 @@ for _ in res_list:
     print(_)
 ```
 
-#### `search`查找相似文本
+# `search`查找相似文本
 
 * 返回的是一个`list`,里面是`str`类型的文本
 * `def search(self, query: str, top_k: int = 3) -> list[str]:`中的`query`是查询的文本,`top_k`是返回的文本数量
